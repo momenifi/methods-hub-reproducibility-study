@@ -1,0 +1,4 @@
+condition,platform_raw,n,mean_familiarity,sd_familiarity
+Condition A (Uncurated),External Repo (Github + Hugging Face),18,3.4444444444444446,1.0966377611066325
+Condition B (Curated no MyBinder),Methods Hub (no myBinder),19,2.789473684210526,0.8549819600709617
+Condition C (Curated + MyBinder),Methods Hub (with myBinder),10,2.8,1.0327955589886444

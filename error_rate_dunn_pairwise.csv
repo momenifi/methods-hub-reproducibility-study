@@ -1,0 +1,4 @@
+comparison,condition_1,condition_2,n_1,n_2,z_value,p_raw,p_holm,p_bonferroni,significant_holm_0_05,significant_bonferroni_0_05
+A vs B,Condition A (Uncurated),Condition B (Curated no MyBinder),18,19,0.6896801566004706,0.4903953473217726,0.4903953473217726,1.0,False,False
+A vs C,Condition A (Uncurated),Condition C (Curated + MyBinder),18,10,2.9514591494904874,0.003162763790369106,0.009488291371107318,0.009488291371107318,True,True
+B vs C,Condition B (Curated no MyBinder),Condition C (Curated + MyBinder),19,10,2.398947172769649,0.01644228660874658,0.03288457321749316,0.049326859826239744,True,True

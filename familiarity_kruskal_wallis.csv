@@ -1,0 +1,2 @@
+test,metric,groups,h_statistic,p_value,df
+Kruskal-Wallis,familiarity with programming(1 to 5),Condition A vs Condition B vs Condition C,4.842021436972975,0.08883178814049547,2

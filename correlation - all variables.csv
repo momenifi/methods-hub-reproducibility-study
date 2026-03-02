@@ -1,0 +1,48 @@
+Participant ID,Platform,Method,time on task,reproducibility,assistance frequency,error rate (Error Bs),familiarity with programming(1 to 5),Background Ranks (1-3),reproducibility(binary),Rank Familiarity,Rank Background,Rank Time on Task,Rank Reproducibility,Rank Assistance,Rank Errors,Rank Autonomy,Rank Ease,Rank Clarity,Rank Confidence,Rank Docs
+1,Methods Hub (no myBinder),mDetoxifier: Multilingual text detoxifier,70.33,Yes,5,5,3,2,1,24,28,27,28.5,41,43.5,21.5,2.5,4.5,6,9
+3,Methods Hub (no myBinder),Semantic search over social media posts,100.93,Yes,1,2,2,2,1,9,28,46,28.5,13.5,32,4.5,9,27.5,22,32.5
+5,Methods Hub (no myBinder),Claims retrieval,29.3,Yes,4,0,3,1,1,24,11.5,10,28.5,37,10.5,21.5,19.5,16.5,14.5,32.5
+9,Methods Hub (no myBinder),Tutorial on using SSciBERT Politics,73.37,Yes,2,0,2,3,1,9,40.5,28,28.5,23.5,10.5,21.5,33.5,35,31.5,32.5
+10,Methods Hub (no myBinder),Propensity score matching,46.22,Yes,2,1,3,1,1,24,11.5,18.5,28.5,23.5,24,41,33.5,16.5,22,32.5
+11,Methods Hub (no myBinder),4Chan data collection,7.43,Yes,0,0,4,1,1,38,11.5,2,28.5,4.5,10.5,41,33.5,27.5,31.5,9
+12,Methods Hub (no myBinder),Text edit distance,12.07,Yes,2,0,3,2,1,24,28,3,28.5,23.5,10.5,41,33.5,43.5,22,32.5
+15,Methods Hub (no myBinder),Word embeddings bias analysis,79.27,Yes,4,1,4,2,1,38,28,33,28.5,37,24,21.5,33.5,35,31.5,32.5
+18,Methods Hub (no myBinder),Topic (using Topic modeling) based sentiment analysis,86.27,Yes,5,4,2,1,1,9,11.5,41,28.5,41,40.5,21.5,19.5,16.5,31.5,32.5
+19,Methods Hub (no myBinder),Tutorial on using SSciBERT Politics,59.83,Yes,2,1,1,2,1,1.5,28,23,28.5,23.5,24,21.5,33.5,35,31.5,32.5
+20,Methods Hub (no myBinder),mDetoxifier: Multilingual text detoxifier,85.25,No,3,2,4,1,0,38,11.5,40,5,31.5,32,4.5,33.5,16.5,14.5,9
+24,Methods Hub (no myBinder),Claims retrieval,53.13,No,0,0,3,1,0,24,11.5,22,5,4.5,10.5,4.5,19.5,27.5,31.5,9
+25,Methods Hub (no myBinder),Propensity score matching,90.78,No,4,5,2,2,0,9,28,44,5,37,43.5,21.5,33.5,16.5,6,32.5
+26,Methods Hub (no myBinder),Word embeddings bias analysis,34.03,Yes,5,2,4,3,1,38,40.5,13,28.5,41,32,21.5,33.5,27.5,42,32.5
+28,Methods Hub (no myBinder),Text edit distance,27.97,Yes,3,0,2,1,1,9,11.5,9,28.5,31.5,10.5,21.5,33.5,35,22,32.5
+29,Methods Hub (no myBinder),Semantic search over social media posts,50.17,Yes,0,2,3,2,1,24,28,21,28.5,4.5,32,21.5,19.5,16.5,6,9
+34,Methods Hub (no myBinder),Topic (using Topic modeling) based sentiment analysis,101.5,Yes,3,2,3,1,1,24,11.5,47,28.5,31.5,32,21.5,19.5,35,42,32.5
+36,Methods Hub (no myBinder),Discovering Themes in Text Data with Topic Modeling (Latent dirichlet allocation),77.4,Yes,2,3,2,3,1,9,40.5,32,28.5,23.5,37.5,21.5,9,4.5,42,32.5
+37,Methods Hub (no myBinder),Discovering Themes in Text Data with Topic Modeling (Latent dirichlet allocation),46.22,Yes,1,1,3,1,1,24,11.5,18.5,28.5,13.5,24,41,44.5,43.5,42,32.5
+2,External Repo (Github + Hugging Face),mDetoxifier: Multilingual text detoxifier,36,Yes,3,1,4,1,1,38,11.5,14,28.5,31.5,24,21.5,2.5,16.5,6,9
+4,External Repo (Github + Hugging Face),Semantic search over social media posts,81.42,Yes,6,4,5,3,1,45.5,40.5,35,28.5,44,40.5,21.5,33.5,43.5,42,32.5
+6,External Repo (Github + Hugging Face),Discovering Themes in Text Data with Topic Modeling (Latent dirichlet allocation),14.93,Yes,2,1,5,1,1,45.5,11.5,5,28.5,23.5,24,41,9,4.5,14.5,32.5
+7,External Repo (Github + Hugging Face),Tutorial on using SSciBERT Politics,33.42,Yes,1,0,2,3,1,9,40.5,12,28.5,13.5,10.5,41,44.5,43.5,22,32.5
+8,External Repo (Github + Hugging Face),Claims retrieval,46.65,No,2,0,4,3,0,38,40.5,20,5,23.5,10.5,4.5,2.5,4.5,6,9
+13,External Repo (Github + Hugging Face),Text edit distance,16.4,Yes,0,0,4,1,1,38,11.5,7,28.5,4.5,10.5,41,44.5,16.5,42,32.5
+14,External Repo (Github + Hugging Face),Claims retrieval,83.23,No,0,1,4,3,0,38,40.5,36,5,4.5,24,21.5,9,16.5,6,9
+16,External Repo (Github + Hugging Face),4Chan data collection,60.48,No,3,2,4,1,0,38,11.5,24,5,31.5,32,21.5,2.5,4.5,6,9
+17,External Repo (Github + Hugging Face),Word embeddings bias analysis,87.23,No,1,2,3,1,0,24,11.5,42,5,13.5,32,4.5,33.5,43.5,6,32.5
+21,External Repo (Github + Hugging Face),Word embeddings bias analysis,83.83,Yes,7,4,3,3,1,24,40.5,38,28.5,46,40.5,21.5,9,16.5,22,9
+22,External Repo (Github + Hugging Face),mDetoxifier: Multilingual text detoxifier,66.03,Yes,4,2,1,1,1,1.5,11.5,26,28.5,37,32,4.5,19.5,35,22,32.5
+23,External Repo (Github + Hugging Face),Topic (using Topic modeling) based sentiment analysis,74.02,Yes,10,10,4,3,1,38,40.5,30,28.5,47,47,21.5,33.5,43.5,42,32.5
+27,External Repo (Github + Hugging Face),4Chan data collection,76.4,Yes,6,7,5,1,1,45.5,11.5,31,28.5,44,46,41,9,4.5,42,9
+30,External Repo (Github + Hugging Face),Text edit distance,15.67,Yes,2,0,3,3,1,24,40.5,6,28.5,23.5,10.5,41,33.5,35,42,32.5
+31,External Repo (Github + Hugging Face),Tutorial on using SSciBERT Politics,12.7,Yes,2,0,3,1,1,24,11.5,4,28.5,23.5,10.5,41,44.5,35,42,32.5
+32,External Repo (Github + Hugging Face),Propensity score matching,63.15,Yes,3,4,3,3,1,24,40.5,25,28.5,31.5,40.5,41,19.5,16.5,14.5,9
+33,External Repo (Github + Hugging Face),Propensity score matching,43.75,Yes,2,6,2,2,1,9,28,16,28.5,23.5,45,21.5,19.5,16.5,14.5,32.5
+35,External Repo (Github + Hugging Face),Word embeddings bias analysis,84.85,No,6,2,3,1,0,24,11.5,39,5,44,32,4.5,9,27.5,6,9
+101,Methods Hub (with myBinder),Claims retrieval,39.75,Yes,4,0,2,3,1,9,40.5,15,28.5,37,10.5,21.5,9,4.5,6,9
+102,Methods Hub (with myBinder),Semantic search over social media posts,33.12,Yes,1,0,3,3,1,24,40.5,11,28.5,13.5,10.5,41,44.5,35,6,32.5
+103,Methods Hub (with myBinder),Discovering Themes in Text Data with Topic Modeling (Latent dirichlet allocation),88.7,Yes,0,0,2,1,1,9,11.5,43,28.5,4.5,10.5,4.5,19.5,16.5,31.5,9
+104,Methods Hub (with myBinder),Tutorial on using SSciBERT Politics,44.43,Yes,1,0,2,1,1,9,11.5,17,28.5,13.5,10.5,21.5,33.5,16.5,31.5,32.5
+105,Methods Hub (with myBinder),Topic (using Topic modeling) based sentiment analysis,91.88,No,1,0,2,2,0,9,28,45,5,13.5,10.5,21.5,9,27.5,42,9
+106,Methods Hub (with myBinder),Propensity score matching,83.28,Yes,1,3,5,1,1,45.5,11.5,37,28.5,13.5,37.5,21.5,19.5,16.5,31.5,32.5
+107,Methods Hub (with myBinder),Text edit distance,5.68,Yes,0,0,4,2,1,38,28,1,28.5,4.5,10.5,21.5,44.5,43.5,22,32.5
+108,Methods Hub (with myBinder),Word embeddings bias analysis,22.42,Yes,0,0,3,3,1,24,40.5,8,28.5,4.5,10.5,41,33.5,43.5,31.5,32.5
+109,Methods Hub (with myBinder),4Chan data collection,80.6,Yes,1,0,2,2,1,9,28,34,28.5,13.5,10.5,21.5,19.5,4.5,14.5,32.5
+110,Methods Hub (with myBinder),mDetoxifier: Multilingual text detoxifier,73.8,Yes,1,0,3,1,1,24,11.5,29,28.5,13.5,10.5,21.5,19.5,16.5,22,9

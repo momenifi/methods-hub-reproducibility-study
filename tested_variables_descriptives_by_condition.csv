@@ -1,0 +1,4 @@
+condition,platform_raw,n_total,success_rate_mean,time_on_task_median,time_on_task_mean,error_rate_median,error_rate_mean
+Condition A (Uncurated),External Repo (Github + Hugging Face),18,0.7222222222222222,61.815,54.45333333333333,2.0,2.5555555555555554
+Condition B (Curated no MyBinder),Methods Hub (no myBinder),19,0.8421052631578947,59.83,59.55105263157896,1.0,1.631578947368421
+Condition C (Curated + MyBinder),Methods Hub (with myBinder),10,0.9,59.114999999999995,56.366,0.0,0.3

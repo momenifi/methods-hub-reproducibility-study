@@ -1,0 +1,4 @@
+test,metric,statistic_name,statistic,p_value,df,effect_size,effect_size_name,n_total
+Chi-square,reproducibility(binary),chi2,1.5448069491467458,0.46190156444511077,2,0.18129598164484798,Cramer's V,47
+Kruskal-Wallis,time on task,H,0.2785404293233032,0.8699929118533896,2,,,47
+Kruskal-Wallis,error rate (Error Bs),H,9.11497792099297,0.010488362597658197,2,,,47
